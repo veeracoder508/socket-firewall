@@ -1,3 +1,7 @@
+---
+icon: simple/scroll-text
+---
+
 To take your **Socket FireWall (SFW)** from a simple concept to a robust, modular application, you need a structured architectural blueprint.
 
 For an educational yet powerful project, a **Reverse Proxy / Application-Layer Firewall** architecture is the most practical approach. It acts as an intermediary, intercepting connections, inspecting them, and forwarding approved traffic to the actual destination.
