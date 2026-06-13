@@ -1,0 +1,17 @@
+{
+  "firewall_settings": {
+    "default_policy": "allow",
+    "max_connections_per_ip": 50
+  },
+  "blocklist": {
+    "ips": [
+      "185.220.101.5",
+      "45.134.144.0/24"
+    ],
+    "ports": [22, 23, 445],
+    "keywords": ["malware", "exploit-payload", "<script>", "DROP TABLE"]
+  },
+  "allowlist": {
+    "ips": ["127.0.0.1", "192.168.1.10"]
+  }
+}

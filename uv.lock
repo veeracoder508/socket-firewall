@@ -171,8 +171,16 @@ dependencies = [
     { name = "zensical" },
 ]
 
+[package.dev-dependencies]
+dev = [
+    { name = "socket-firewall" },
+]
+
 [package.metadata]
 requires-dist = [{ name = "zensical", specifier = ">=0.0.45" }]
+
+[package.metadata.requires-dev]
+dev = [{ name = "socket-firewall", virtual = "." }]
 
 [[package]]
 name = "tomli"
